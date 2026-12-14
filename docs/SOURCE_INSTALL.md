@@ -8,6 +8,21 @@ layout: `START-HERE.bat --setup` and `./setup.sh --setup` do what `SETUP.bat` di
 Run them from a cloned or extracted **source folder**. They may install dependencies, prepare model files and
 acquire or build an engine. Check [model requirements](MODELS.md) before downloading.
 
+## Python requirement and existing environments
+
+Source setup requires **Python 3.11 or newer**. Pillow 13.0.0 fixes the
+[TIFF save vulnerability](https://github.com/advisories/GHSA-xcvg-w56q-r89m) and no longer supports Python 3.10.
+The packaged app, packaged Terminal and standalone portable monitor are unchanged.
+
+Stop the source server before updating. Keep your model files and settings.
+
+- **Python 3.10:** install a supported Python, rename `terminal/.venv` (or `.venv` on older checkouts)
+  as a backup, then rerun the launcher below to create a fresh environment.
+- **Python 3.11+:** older installations can reuse existing packages. From the repository root, run
+  `terminal/.venv/bin/python -m pip install -r terminal/requirements.txt` on Linux or Mac, or
+  `terminal\.venv\Scripts\python.exe -m pip install -r terminal/requirements.txt` on Windows.
+  Use that interpreter with `-m pip show Pillow` to confirm version 13.0.0 before restarting.
+
 ## Quick start
 
 | I use | Run in the source folder |
