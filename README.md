@@ -163,6 +163,10 @@ Follow the prompts to download and start a model. [Terminal guide](docs/TERMINAL
 
 [Build from source](docs/SOURCE_INSTALL.md) · [Docker](docs/DOCKER.md) · [Full install guide](docs/INSTALL.md)
 
+Source setup requires **Python 3.11+** and pins **Pillow 13.0.0**. If you already run from source,
+[update your virtual environment](docs/SOURCE_INSTALL.md#python-requirement-and-existing-environments).
+The packaged app and Terminal are unchanged.
+
 <a id="what-you-need"></a>
 
 ## Hardware
